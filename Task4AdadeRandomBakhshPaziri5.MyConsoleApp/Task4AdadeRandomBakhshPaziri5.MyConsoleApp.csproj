@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="C:\Users\r565\Desktop\Task4Adade RandomVaBakhshPaziri5.MyConsoleApp.cs" Link="Task4Adade RandomVaBakhshPaziri5.MyConsoleApp.cs" />
+  </ItemGroup>
+
+</Project>

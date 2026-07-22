@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36109.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task4AdadeRandomBakhshPaziri5.MyConsoleApp", "Task4AdadeRandomBakhshPaziri5.MyConsoleApp\Task4AdadeRandomBakhshPaziri5.MyConsoleApp.csproj", "{CCD89D51-8D5F-4C69-89D9-72DFCD62870F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CCD89D51-8D5F-4C69-89D9-72DFCD62870F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CCD89D51-8D5F-4C69-89D9-72DFCD62870F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CCD89D51-8D5F-4C69-89D9-72DFCD62870F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CCD89D51-8D5F-4C69-89D9-72DFCD62870F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {242DA14C-27E7-4DA6-A24A-D6EBE6C27A6D}
+	EndGlobalSection
+EndGlobal
